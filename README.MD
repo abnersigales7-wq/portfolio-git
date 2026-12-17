@@ -1,12 +1,20 @@
-# Portfólio
+# Portfólio — Projetos Desenvolvidos
 
-Portfólio pessoal desenvolvido em HTML e CSS, com seção dedicada aos projetos desenvolvidos e controle de versão via Git e GitHub.
+Repositório público para apresentação do portfólio web, organização da documentação e prática de versionamento com Git e GitHub.
 
-## Estrutura
-- `index.html` — estrutura da página e seção de projetos (`#projetos`)
-- `style.css` — estilos e layout dos cards de projetos
-- `README.MD` — documentação do repositório
-- `.gitignore` — arquivos ignorados no versionamento (como `.env`)
+## Visão Geral
+Este repositório contém a estrutura base de um portfólio em HTML e CSS com uma seção dedicada aos projetos desenvolvidos (`#projetos`).
 
-## Repositório
-Publicado na branch `main` em: `https://github.com/abnersigales7-wq/portfolio-git`
+## Estrutura do Projeto
+- `index.html` — estrutura da página principal e seção de projetos desenvolvidos
+- `style.css` — estilos visuais e layout em grade (`grid`) dos cards de projetos
+- `README.MD` — documentação e guia rápido do repositório
+- `.gitignore` — definição de arquivos ignorados no Git (como `.env`)
+
+## Seção de Projetos Desenvolvidos
+A seção `#projetos` no `index.html` organiza os projetos em cards para facilitar a visualização e a manutenção.
+
+## Sincronização e Entrega
+- **Branch principal:** `main`
+- **Repositório remoto:** `https://github.com/abnersigales7-wq/portfolio-git`
+- **Status:** versionado localmente e publicado no GitHub
